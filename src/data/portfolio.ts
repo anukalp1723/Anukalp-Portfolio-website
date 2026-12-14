@@ -78,7 +78,7 @@ export const HERO_CONFIG = {
   badge: 'Full Stack AI Engineer • MBRDI',
   headline: 'Building scalable AI & cloud systems that drive impact',
   subtext:
-    'Full Stack AI Engineer (2+ yrs, B.E. 9.1 CGPA) crafting Java 17+ & Spring Boot microservices, Python/LangChain RAG workflows, and React/Angular TypeScript applications on AWS & Kubernetes.',
+    'Full Stack AI Engineer (3+ yrs, B.E. 9.1 CGPA) crafting Java 17+ & Spring Boot microservices, Python/LangChain RAG workflows, and React/Angular TypeScript applications on AWS & Kubernetes.',
   primaryCta: "Let's talk",
   secondaryCta: 'View my work',
   featuredStatusLabel: 'Featured work',
@@ -95,7 +95,7 @@ export const HERO_CONFIG = {
 
 export const METRICS: MetricItem[] = [
   {
-    value: '2+',
+    value: '3+',
     label: 'Years of Experience',
     detail: 'Mercedes-Benz R&D India (MBRDI) & Intellipaat • B.E. 9.1 CGPA',
   },
