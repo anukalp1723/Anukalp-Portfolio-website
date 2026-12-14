@@ -1,0 +1,6 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+Man_turning_head_smiling_2a5298df_1080p-jpg-frames
